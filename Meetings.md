@@ -3,5 +3,5 @@
 **1/31/2023**
 * discussed project topic ideas
 * created a shared word document for design documentation
-* updated readme
+* updated readme to include group member information
 * set date for our next group meeting
