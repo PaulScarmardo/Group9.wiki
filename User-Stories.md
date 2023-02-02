@@ -1,6 +1,7 @@
 User Story 1:
 
-User Story 2:
+User Story 2 (Buyer):
+Add item to cart - I would like to have an option to add an item to my shopping cart as a buyer
 
 User Story 3 (Seller): 
      Adding Item to Site - I would like to be able to add an item to the site as a seller with the editable categories Price, Category, Name, Description, Picture
