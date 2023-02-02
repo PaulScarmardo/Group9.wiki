@@ -5,3 +5,8 @@
 * created a shared word document for design documentation
 * updated readme to include group member information
 * set date for our next group meeting
+
+**2/2/2023**
+* began user stories
+* decided name of project
+* began editing SRS document
