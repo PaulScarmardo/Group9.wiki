@@ -1,4 +1,5 @@
-User Story 1:
+User Story 1 (Admin):
+Approve/Block new products - I would like to be able to approve and block new products from sellers to maintain the integrity of the website
 
 User Story 2 (Buyer):
 Add item to cart - I would like to have an option to add an item to my shopping cart as a buyer
