@@ -10,3 +10,7 @@
 * began user stories
 * decided name of project
 * began editing SRS document
+
+**2/6/2023**
+* finalized SRS doc
+* finished user stories on wiki pages
