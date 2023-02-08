@@ -2,14 +2,14 @@
 
 **1/31/2023**
 * discussed project topic ideas
-* created a shared word document for design documentation
+* created a shared word document for the SRS document
 * updated readme to include group member information
 * set date for our next group meeting
 
 **2/2/2023**
 * began user stories
 * decided name of project
-* began editing SRS document
+* began editing SRS document (finished section 1 - introduction)
 
 **2/6/2023**
 * finalized SRS doc
