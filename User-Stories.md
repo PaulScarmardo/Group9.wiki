@@ -7,21 +7,21 @@ As an admin, I would like to be able to approve and block new products from sell
 As an admin, I would like to be able to search for different users to either block them or give them new permissions
 
 ## User Story 3:
-Add item to cart
-### As a buyer, I would like to have an option to add an item to my shopping cart 
+### Add item to cart
+As a buyer, I would like to have an option to add an item to my shopping cart 
 
 ## User Story 4:
-Search for an item
-### As a buyer, I would like to be able to search for a specific item I want
+### Search for an item
+As a buyer, I would like to be able to search for a specific item I want
 
 ## User Story 5: 
-Adding Item to Site
-### As a seller, I would like to be able to add an item to the site as a seller with the editable categories Price, Category, Name, Description
+### Adding Item to Site
+As a seller, I would like to be able to add an item to the site as a seller with the editable categories Price, Category, Name, Description
 
 ## User Story 6:
-Changing Item on Site
-### As a seller, I would like to be able to modify an item I have already put on the site
+### Changing Item on Site
+As a seller, I would like to be able to modify an item I have already put on the site
 
 ## User Story 7:
-Accept Payment
-### As a seller, I should be able to accept payment from buyers
+### Accept Payment
+As a seller, I should be able to accept payment from buyers
