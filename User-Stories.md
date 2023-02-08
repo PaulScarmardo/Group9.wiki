@@ -1,5 +1,6 @@
 ## User Story 1:
-Approve/Block new products - As an admin, I would like to be able to approve and block new products from sellers to maintain the integrity of the website
+### Approve/Block new products - 
+As an admin, I would like to be able to approve and block new products from sellers to maintain the integrity of the website
 
 ## User Story 2:
 Search for different users - As an admin, I would like to be able to search for different users to either block them or give them new permissions
