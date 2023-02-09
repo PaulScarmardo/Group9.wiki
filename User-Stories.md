@@ -8,7 +8,7 @@ As an admin, I would like to be able to search for different users to either blo
 
 ## User Story 3:
 ### Add item to cart
-As a buyer, I would like to have an option to add an item to my shopping cart 
+As a buyer, I would like to have an option to add an item to my shopping cart, which I can use to purchase a number of items at once
 
 ## User Story 4:
 ### Search for an item
@@ -25,3 +25,11 @@ As a seller, I would like to be able to modify an item I have already put on the
 ## User Story 7:
 ### Accept Payment
 As a seller, I should be able to accept payment from buyers
+
+## User Story 8:
+### Login/Logout
+As a user, I would like to be able to login to my account using a username and password and logout after finishing my tasks
+
+## User Story 9:
+### Return Product
+As a buyer, I would like to be able to return a product that I have purchased previously and receive refund
