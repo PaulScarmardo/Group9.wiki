@@ -16,7 +16,7 @@
 2c. If the item is not found, instead of displaying items, the screen will be empty and display a message telling the user no items with that name were found. 
 
 ## Approve/Block New Products from Sellers
-1. There will need to be a database table created for sellers to submit their prospective products for admins' approval because each of these products need to be approved or blocked by an admin before they can be added to the sellers' inventory, which will have a separate database table created for it.
+1. There will need to be a database table created for sellers to submit their prospective products for admins' approval because each of these products needs to be approved or blocked by an admin before they can be added to the sellers' inventory, which will have a separate database table created for it.
 2. Once the table for sellers' submissions is created, we can implement an approval/blocking program using Python.
 2a. The program will display the table of new products that need to be approved/blocked.
 2b. Once the admin clicks on a specific product to view details about it, the program will display all of the details associated with it (included by the seller).
@@ -24,7 +24,7 @@
 2d. If the admin chooses to approve the product, it should be added to the seller's inventory.
 2e. If the admin chooses to block the product, it should not be added to the seller's inventory.
 2f. After the admin approves/blocks the product, they will be redirected back to the prospective products table that contains all of the products that need to be approved/blocked. 
-2g. Then the newly approved/blocked product will be removed from the prospective products table, and the 	program will then refresh the table and display the product(s) that still need to be approved/blocked.
+2g. Then the newly approved/blocked product will be removed from the prospective products table, and the program will then refresh the table and display the product(s) that still need to be approved/blocked.
 2h. This process will be repeated until the admin chooses to exit the table.
 3. Once the admin approves/blocks all prospective products in the list, they will be redirected to the home page and a message will appear telling them that they cleared the prospective products table.
 
