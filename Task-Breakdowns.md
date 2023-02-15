@@ -33,4 +33,4 @@
 2. We will use HTML to create a visible search bar for the admin to use.
 2a. The search bar will look for a user based on the Username of the user (since it's more unique than their Name) and will use a Python search algorithm to find the user in the table.
 2b. If the user is found, all of the info associated with it will be displayed for the admin to see.
-2c. If the user is not found, the screen will not display the user's info, but it will display a message telling the admin that no user with that username was found.
+  2c. If the user is not found, the screen will not display the user's info, but it will display a message telling the admin that no user with that username was found.
