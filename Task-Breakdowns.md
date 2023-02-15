@@ -18,7 +18,7 @@
 ## Approve/Block New Products from Sellers
 1. There will need to be a database table created for sellers to submit their prospective products for admins' approval because each of these products needs to be approved or blocked by an admin before they can be added to the sellers' inventory, which will have a separate database table created for it.
 2. Once the table for sellers' submissions is created, we can implement an approval/blocking program using Python.
-2a. The program will display the table of new products that need to be approved/blocked.
+### 2a. The program will display the table of new products that need to be approved/blocked.
 2b. Once the admin clicks on a specific product to view details about it, the program will display all of the details associated with it (included by the seller).
 2c. Then the admin can click on a visible Approve or Block button created by HTML to approve/block the product (the button will only be visible once the prospective product is clicked on for viewing its details).
 2d. If the admin chooses to approve the product, it should be added to the seller's inventory.
