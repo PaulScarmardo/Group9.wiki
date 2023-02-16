@@ -16,11 +16,10 @@ As a buyer, I would like to have an option to add an item to my shopping cart, w
 2a. Next to each product that is being displayed on site, implement a checkbox that allows user to select the product.  
 2b. At the bottom of the display page, have a button that the user can click to add all of the selected items to cart.  
 3. Upon the user adding an item (or items) to cart, modify the shopping cart database.  
-3a. For each item that is being added:  
-* Search through the database to determine whether the user has previously added the item to their cart.
-* If the corresponding item is found under the username, simply increment the quantity by 1.
-* If the item is not found, insert a new entry.
-3b. If inserting a new entry, insert the entry in alphabetical/increasing order based on usernames then item ID.  
+3a. For each item that is being added, search through the database to determine whether the user has previously added the item to their cart.  
+3b. If the corresponding item is found under the username, simply increment the quantity by 1.  
+3c. If the item is not found, insert a new entry.  
+3b. If inserting a new entry, insert the entry in alphabetical/increasing order based on usernames then item ID.
 
 ## User Story 4:
 ### Search for an item
