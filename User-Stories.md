@@ -48,10 +48,10 @@ As a buyer, I would like to be able to return a product that I have purchased pr
 2. Implement a button on the main page that gives users the option to return products.  
 3. Upon clicking the button, all previous purchases made by the user will be displayed on the screen.  
 3a. For each entry in the order history database that matches the user's username, display the item ID, item description (which can be obtained by searching for the item ID in the inventory database), quantity purchased, payment used, and date purchased.  
-4. implement a radio button next to each purchase that the user can select to return.
-5. 
-upon clicking that button, the user will be given a list of all the items that the user has previously bought
-^ this is done by searching through the order history database and finding all matches for that username
-once the user has selected an item, the request will be added to the messages database with the request, the buyer's username and the seller's username.
-Once the seller logs on, they will be prompted by the request and the request will be removed from the messages database. 
-The seller must then select OK to refund the purchase and the approval will then be added to the messages database for when the buyer logs on next time.
+4. Implement a radio button next to each purchase for the user to select and a confirm button at the bottom of the page.  
+5. Upon clicking the confirmation button, prompt the user on a new page for the quantity of that item they wish to return.  
+5a. Implement a textbox that allows the user to enter the amount that they wish to return.  
+5b. Perform validation checks for the amount entered (must be a positive int, must not exceed the amount purchased, etc.).  
+6. Modify databases accordingly.  
+6a. Decrement the purchased quantity in order history database accordingly.  
+6b. Increment the stock quantity in inventory database accordingly.
