@@ -17,7 +17,7 @@ As a buyer, I would like to have an option to add an item to my shopping cart, w
 2b. At the bottom of the display page, have a button that the user can click to add all of the selected items to cart.  
 3. Upon the user adding an item (or items) to cart, modify the shopping cart database.  
 3a. For each item that is being added, search through the database to determine whether the user has previously added the item to their cart.  
-3b. If the corresponding item is found under the username, simply increment the quantity by 1.  
+3b. If the corresponding item is found under the username, simply increment its quantity by 1.  
 3c. If the item is not found, insert a new entry in alphabetical/increasing order based on usernames then item ID.  
 
 ## User Story 4:
@@ -44,8 +44,12 @@ As a user, I would like to be able to login to my account using a username and p
 ### Return Product
 As a buyer, I would like to be able to return a product that I have purchased previously and receive refund
 ### Task Breakdown
-have an order history database
-have a button for return a product on site
+1. Ensure the existence of an order history database. This database should contain: username, item ID, quantity, payment used, and date.  
+2. Implement a button on the main page that gives users the option to return products.  
+3. Upon clicking the button, all previous purchases made by the user will be displayed on the screen.  
+3a. For each entry in the order history database that matches the user's username, display the item ID, item description (which can be obtained by searching for the item ID in the inventory database), quantity purchased, payment used, and date purchased.  
+4. implement a radio button next to each purchase that the user can select to return.
+5. 
 upon clicking that button, the user will be given a list of all the items that the user has previously bought
 ^ this is done by searching through the order history database and finding all matches for that username
 once the user has selected an item, the request will be added to the messages database with the request, the buyer's username and the seller's username.
