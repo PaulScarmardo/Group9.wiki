@@ -2,15 +2,15 @@
 ### Approve/Block new products
 As an admin, I would like to be able to approve and block new products from sellers to maintain the integrity of the website
 ### Task Breakdown
-1. 1. Create a database table for a seller to submit their prospective products for an admin's approval so each product can be approved/blocked before they are added to the seller's inventory, which will have a separate database table created for it.
-2. Implement an approval/blocking program using Python.
-> 2a. The program will display the table of new product(s) that need to be approved/blocked.
-> 2b. The admin can then click on a specific product to view details about it that will be included by the seller, and the program will display these details.
-> 2c. The admin can then click on a visible Approve or Block button created by HTML.
-> 2d. If the admin approves the product, it will be added to the seller's inventory table, but if the admin blocks the product, it will not be added to the seller's inventory table.
-> 2e. The product that has been approved/blocked will be removed from the prospective products table.
-> 2f. The admin will then be redirected back to the prospective products table with it refreshed and no longer containing the product that was just approved/blocked.
-> 2g. The process will be repeated until the admin chooses to exit the table.
+1. Create a database table for a seller to submit their prospective products for an admin's approval so each product can be approved/blocked before they are added to the seller's inventory, which will have a separate database table created for it.
+1. 2. Implement an approval/blocking program using Python.
+1. 2a. The program will display the table of new product(s) that need to be approved/blocked.
+1. 2b. The admin can then click on a specific product to view details about it that will be included by the seller, and the program will display these details.
+1. 2c. The admin can then click on a visible Approve or Block button created by HTML.
+1. 2d. If the admin approves the product, it will be added to the seller's inventory table, but if the admin blocks the product, it will not be added to the seller's inventory table.
+1. 2e. The product that has been approved/blocked will be removed from the prospective products table.
+1. 2f. The admin will then be redirected back to the prospective products table with it refreshed and no longer containing the product that was just approved/blocked.
+1. 2g. The process will be repeated until the admin chooses to exit the table.
 3. Once the admin approves/blocks all the prospective products in the table, the admin will be redirected to the home page and a message will appear saying that the prospective products table has been cleared.
 
 ## User Story 2:
