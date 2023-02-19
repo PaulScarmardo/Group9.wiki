@@ -4,6 +4,7 @@ As an admin, I would like to be able to approve and block new products from sell
 ### Task Breakdown
 1. 1. Create a database table for a seller to submit their prospective products for an admin's approval so each product can be approved/blocked before they are added to the seller's inventory, which will have a separate database table created for it.
 2. Implement an approval/blocking program using Python.
+
 2a. The program will display the table of new product(s) that need to be approved/blocked.
 2b. The admin can then click on a specific product to view details about it that will be included by the seller, and the program will display these details.
 2c. The admin can then click on a visible Approve or Block button created by HTML.
