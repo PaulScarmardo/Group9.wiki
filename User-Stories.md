@@ -2,26 +2,26 @@
 ### Approve/Block new products
 As an admin, I would like to be able to approve and block new products from sellers to maintain the integrity of the website
 ### Task Breakdown
-1. Create a database table for a seller to submit their prospective products for an admin's approval so each product can be approved/blocked before they are added to the seller's inventory, which will have a separate database table created for it.
-2. Implement an approval/blocking program using Python.
-2a. The program will display the table of new product(s) that need to be approved/blocked.
-2b. The admin can then click on a specific product to view details about it that will be included by the seller, and the program will display these details.
-2c. The admin can then click on a visible Approve or Block button created by HTML.
-2d. If the admin approves the product, it will be added to the seller's inventory table, but if the admin blocks the product, it will not be added to the seller's inventory table.
-2e. The product that has been approved/blocked will be removed from the prospective products table.
-2f. The admin will then be redirected back to the prospective products table with it refreshed and no longer containing the product that was just approved/blocked.
-2g. The process will be repeated until the admin chooses to exit the table.
-3. Once the admin approves/blocks all the prospective products in the table, the admin will be redirected to the home page and a message will appear saying that the prospective products table has been cleared.
+1. Create a database table for a seller to submit their prospective products for an admin's approval so each product can be approved/blocked before they are added to the seller's inventory, which will have a separate database table created for it.  
+2. Implement an approval/blocking program using Python.  
+2a. The program will display the table of new product(s) that need to be approved/blocked.  
+2b. The admin can then click on a specific product to view details about it that will be included by the seller, and the program will display these details.  
+2c. The admin can then click on a visible Approve or Block button created by HTML.  
+2d. If the admin approves the product, it will be added to the seller's inventory table, but if the admin blocks the product, it will not be added to the seller's inventory table.  
+2e. The product that has been approved/blocked will be removed from the prospective products table.  
+2f. The admin will then be redirected back to the prospective products table with it refreshed and no longer containing the product that was just approved/blocked.  
+2g. The process will be repeated until the admin chooses to exit the table.  
+3. Once the admin approves/blocks all the prospective products in the table, the admin will be redirected to the home page and a message will appear saying that the prospective products table has been cleared.  
 
 ## User Story 2:
 ### Search for different users
 As an admin, I would like to be able to search for different users to either block them or give them new permissions
 ### Task Breakdown
-1. To search for users, we will need to create a database table filled with the users' info: Name, Username, Password, Payment Info, and Shipping Address.
-2. We will use HTML to create a visible search bar for the admin to use.
-2a. The search bar will look for a user based on the Username of the user being searched since usernames are more unique than a user's name. We will use a Python search algorithm to find the user in the table.
-2b. If the user is found, all of the info associated with it will be displayed for the admin to see.
-2c. If the user is not found, the screen will display a message telling the admin that no user with that username was found.
+1. To search for users, we will need to create a database table filled with the users' info: Name, Username, Password, Payment Info, and Shipping Address.  
+2. We will use HTML to create a visible search bar for the admin to use.  
+2a. The search bar will look for a user based on the Username of the user being searched since usernames are more unique than a user's name. We will use a Python search algorithm to find the user in the table.  
+2b. If the user is found, all of the info associated with it will be displayed for the admin to see.  
+2c. If the user is not found, the screen will display a message telling the admin that no user with that username was found.  
 
 ## User Story 3:
 ### Add item to cart
