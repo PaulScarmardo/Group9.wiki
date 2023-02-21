@@ -56,6 +56,16 @@ As a seller, I should be able to accept payment from buyers
 ### Login/Logout
 As a user, I would like to be able to login to my account using a username and password and logout after finishing my tasks
 
+### Task Breakdown
+## Login/Logout 
+1. We will start off by creating a database table for users that holds: Name, Username, Password, Payment Info, and Shipping Address.  
+2. After creating the table to hold users, we will implement a simple login menu using python.  
+2a. The menu will prompt the user to enter their username and password.  
+2b. Upon entering, the program will use a search algorithm like linear or binary search to efficiently search the database for a matching username and password.  
+2c. If it cannot find the matching pair, it will error out notifying the username or password was wrong.  
+2d. It will then repeat this process until the condition is met. 
+3. If condition is met, direct user to login page 
+
 ## User Story 9:
 ### Return Product
 As a buyer, I would like to be able to return a product that I have purchased previously and receive refund
