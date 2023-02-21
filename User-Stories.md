@@ -40,6 +40,13 @@ As a buyer, I would like to have an option to add an item to my shopping cart, w
 ### Search for an item
 As a buyer, I would like to be able to search for a specific item I want
 
+### Task Breakdown 
+1. To search for an item, we will first need a database table to hold all of the items and their properties: Name/ID, Description, and Price.  
+2. With the table available, we will use HTML to create the visible search bar for the user to use.  
+2a. The search bar will look for an item based on the name of the item and will use a python search algorithm like linear or binary search to find the item in the table. 
+2b. If the item is found, all of the properties should be pulled and displayed from the database for the user to view.  
+2c. If the item is not found, instead of displaying items, the screen will be empty and display a message telling the user no items with that name were found. 
+
 ## User Story 5: 
 ### Adding Item to Site
 As a seller, I would like to be able to add an item to the site as a seller with the editable categories Price, Category, Name, Description
@@ -57,7 +64,6 @@ As a seller, I should be able to accept payment from buyers
 As a user, I would like to be able to login to my account using a username and password and logout after finishing my tasks
 
 ### Task Breakdown
-## Login/Logout 
 1. We will start off by creating a database table for users that holds: Name, Username, Password, Payment Info, and Shipping Address.  
 2. After creating the table to hold users, we will implement a simple login menu using python.  
 2a. The menu will prompt the user to enter their username and password.  
