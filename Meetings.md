@@ -20,4 +20,4 @@
 
 **2/21/2023**
 * https://lucid.app/lucidchart/c6005ef1-9049-4692-b771-cb2501f8ac20/edit?invitationId=inv_868c24fe-8155-4008-823f-1aef7a82fa7b
-* started Use Case Diagram
+* started Use Case Diagrams
