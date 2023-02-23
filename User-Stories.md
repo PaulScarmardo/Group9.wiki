@@ -54,6 +54,11 @@ As a seller, I would like to be able to add an item to the site as a seller with
 ## User Story 6:
 ### Changing Item on Site
 As a seller, I would like to be able to modify an item I have already put on the site
+### Task Breakdown
+1.Create an  item database for the separate items on the site.
+1a. The database should include the item name, price, category, and description
+2.Use a python search algorithm to search through the database for the item
+2a. Be able to access the database and be able to change everything about the item
 
 ## User Story 7:
 ### Accept Payment
