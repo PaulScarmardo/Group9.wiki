@@ -5,7 +5,7 @@ As an admin, I would like to be able to approve and block products from sellers 
 1. Create a database table for a seller to store their inventory.   
 2. The admin can view a specific seller's inventory, and if the product is approved by the admin, it will simply stay in the inventory table.  
 3. For the admin to block a product, we will implement a blocking program using Python.  
-3a. The admin can click on a product from a seller's inventory to view it and its description.
+3a. The admin can click on a product from a seller's inventory to view it and its description.  
 3b. The admin can click on a visible Block button created by HTML.  
 3c. The product that has been blocked will be removed from the seller's inventory table.  
 3d. The admin will then be redirected back to the seller's inventory table with it refreshed and no longer containing the product that was just blocked.  
