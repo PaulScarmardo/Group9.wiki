@@ -16,3 +16,7 @@
 ![Login Seq](https://user-images.githubusercontent.com/100154405/221011202-97565686-aca0-43c4-8edc-cea63466f2ab.png)
 ## User Story 9 (Return Product):
 ![return product](https://user-images.githubusercontent.com/102385954/221074965-33425f81-e892-4107-984e-de9b0ff3121d.PNG)
+## User Story 10:
+## User Story 11:
+## User Story 12:
+## User Story 13:
