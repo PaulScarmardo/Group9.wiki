@@ -82,7 +82,7 @@ As a user, I would like to be able to login to my account using a username and p
 As a buyer, I would like to be able to return a product that I have purchased previously and receive refund
 ### Task Breakdown
 1. Ensure the existence of an order history database. This database should contain: username, item ID, quantity, payment used, and date.  
-2. Implement a button on the main page that gives users the option to return products.  
+2. Implement a button on the main page that gives users the option to view order history.  
 3. Upon clicking the button, all previous purchases made by the user will be displayed on the screen.  
 3a. For each entry in the order history database that matches the user's username, display the item ID, item description (which can be obtained by searching for the item ID in the inventory database), quantity purchased, payment used, and date purchased.  
 4. Implement a radio button next to each purchase for the user to select and a confirm button at the bottom of the page.  
