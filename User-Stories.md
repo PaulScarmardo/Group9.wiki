@@ -1,17 +1,15 @@
 ## User Story 1:
 ### Approve/Block new products
-As an admin, I would like to be able to approve and block new products from sellers to maintain the integrity of the website
+As an admin, I would like to be able to approve and block products from sellers to maintain the integrity of the website
 ### Task Breakdown
-1. Create a database table for a seller to submit their prospective products for an admin's approval so each product can be approved/blocked before they are added to the seller's inventory, which will have a separate database table created for it.  
-2. Implement an approval/blocking program using Python.  
-2a. The program will display the table of new product(s) that need to be approved/blocked.  
-2b. The admin can then click on a specific product to view details about it that will be included by the seller, and the program will display these details.  
-2c. The admin can then click on a visible Approve or Block button created by HTML.  
-2d. If the admin approves the product, it will be added to the seller's inventory table, but if the admin blocks the product, it will not be added to the seller's inventory table.  
-2e. The product that has been approved/blocked will be removed from the prospective products table.  
-2f. The admin will then be redirected back to the prospective products table with it refreshed and no longer containing the product that was just approved/blocked.  
-2g. The process will be repeated until the admin chooses to exit the table.  
-3. Once the admin approves/blocks all the prospective products in the table, the admin will be redirected to the home page and a message will appear saying that the prospective products table has been cleared.  
+1. Create a database table for a seller to store their inventory.   
+2. The admin can view a specific seller's inventory, and if the product is approved by the admin, it will simply stay in the inventory table.  
+3. For the admin to block a product, we will implement a blocking program using Python.  
+3a. The admin can click on a product from a seller's inventory to view it and its description.
+3b. The admin can click on a visible Block button created by HTML.  
+3c. The product that has been blocked will be removed from the seller's inventory table.  
+3d. The admin will then be redirected back to the seller's inventory table with it refreshed and no longer containing the product that was just blocked.  
+3e. The process will be repeated until the admin chooses to exit the table.  
 
 ## User Story 2:
 ### Search for different users
