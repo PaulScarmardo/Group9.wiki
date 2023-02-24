@@ -21,3 +21,11 @@
 **2/21/2023**
 * https://lucid.app/lucidchart/c6005ef1-9049-4692-b771-cb2501f8ac20/edit?invitationId=inv_868c24fe-8155-4008-823f-1aef7a82fa7b
 * started Use Case Diagrams
+
+**2/23/2023**
+* Started on UML class diagrams
+* Started on sequence diagrams
+
+**2/24/2023**
+* Finished assigning the remainder diagrams to team members
+* Started on activity and state diagrams
