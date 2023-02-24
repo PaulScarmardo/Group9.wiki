@@ -50,6 +50,12 @@ As a buyer, I would like to be able to search for a specific item I want
 ## User Story 5: 
 ### Adding Item to Site
 As a seller, I would like to be able to add an item to the site as a seller with the editable categories Price, Category, Name, Description
+### Task Breakdown
+1.Create an  item database for the separate items on the site.  
+1a. The database should include the item name, price, category, and description  
+2. Sellers will create an item for the site  
+2a. The item will include the name, price, category, and description  
+3. From there the item will be added to the site  
 
 ## User Story 6:
 ### Changing Item on Site
