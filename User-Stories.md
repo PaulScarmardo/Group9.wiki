@@ -138,6 +138,6 @@ As a user, I would like to be able to view the order histories for purchases tha
 1. Ensure the existence of an order history database. This database should contain: username, item ID, quantity, and date.  
 2. Implement a button on the main page of the website that allows each user to view order history.  
 3. Depending on the user type, display the appropriate order history including details regarding the buyer and seller's username, item's ID and its details obtained from the inventory database, quantity purchased, and date purchased.  
-3a. If the user is an admin, iterate through the order history database and display the 20 most recent transactions. 
+3a. If the user is an admin, iterate through the order history database and display the 20 most recent transactions.  
 3b. If the user is a seller, iterate through the order history database and display all transactions belonging to the seller's username.  
 3c. If the user is a buyer, iterate through the order history database and display all transactions belonging to the buyer's username.
