@@ -96,7 +96,8 @@ As a buyer, I would like to be able to return a product that I have purchased pr
 5b. Perform validation checks for the amount entered (must be a positive int, must not exceed the amount purchased, etc.).  
 6. Modify databases accordingly.  
 6a. Decrement the purchased quantity in order history database accordingly.  
-6b. Increment the stock quantity in inventory database accordingly.
+6b. Increment the stock quantity in inventory database accordingly.  
+7. Return the appropriate amount of credit back to the user in the user database.
 
 ## User Story 10:
 ### Checkout
