@@ -33,6 +33,7 @@ As a buyer, I would like to have an option to add an item to my shopping cart, w
 3a. For each item that is being added, search through the database to determine whether the user has previously added the item to their cart.  
 3b. If the corresponding item is found under the username, simply increment its quantity by 1.  
 3c. If the item is not found, insert a new entry in alphabetical/increasing order based on usernames then item ID.  
+4. Decrement the quantity in stock for the item in the inventory database accordingly.  
 
 ## User Story 4:
 ### Search for an item
@@ -49,7 +50,7 @@ As a buyer, I would like to be able to search for a specific item I want
 ### Adding Item to Site
 As a seller, I would like to be able to add an item to the site as a seller with the editable categories Price, Category, Name, Description
 ### Task Breakdown
-1.Create an  item database for the separate items on the site.  
+1.Create an inventory database for the separate items on the site.  
      1a. The database should include the item name, price, category, and description  
 2. Sellers will create an item for the site  
      2a. The item will include the name, price, category, and description  
@@ -59,7 +60,7 @@ As a seller, I would like to be able to add an item to the site as a seller with
 ### Changing Item on Site
 As a seller, I would like to be able to modify an item I have already put on the site
 ### Task Breakdown
-1. Create an item database for the separate items on the site.  
+1. Create an inventory database for the separate items on the site.  
      1a. The database should include the item name, price, category, and description.  
 2. Use a python search algorithm to search through the database for the item.  
      2a. Be able to access the database and be able to change everything about the item.  
@@ -85,7 +86,7 @@ As a user, I would like to be able to login to my account using a username and p
 ### Return Product
 As a buyer, I would like to be able to return a product that I have purchased previously and receive refund
 ### Task Breakdown
-1. Ensure the existence of an order history database. This database should contain: username, item ID, quantity, payment used, and date.  
+1. Ensure the existence of an order history database. This database should contain: username, item ID, quantity, and date.  
 2. Implement a button on the main page that gives users the option to view order history.  
 3. Upon clicking the button, all previous purchases made by the user will be displayed on the screen.  
 3a. For each entry in the order history database that matches the user's username, display the item ID, item description (which can be obtained by searching for the item ID in the inventory database), quantity purchased, payment used, and date purchased.  
@@ -99,16 +100,44 @@ As a buyer, I would like to be able to return a product that I have purchased pr
 
 ## User Story 10:
 ### Checkout
+As a buyer, I would like to be able to purchase everything that I have in my shopping cart
 ### Task Breakdown
+1. Ensure the existence of a shopping cart database. This database should contain entries for username, item ID, and quantity.  
+2. Implement a way for the buyer to view their cart (user story 11).  
+3. Implement a checkout button on the view shopping cart page.  
+4. Perform the necessary operations when the user chooses to checkout.  
+4a. For each item that the buyer has bought, update the balance entry for the respective sellers in the user database.  
+4b. Clear all entries in the cart database belonging to the current buyer's username.  
+5. Display a thank you message on the screen at the end of the process.  
 
 ## User Story 11:
 ### View Shopping Cart
+As a buyer, I would like to be able to view everything that I have in my shopping cart
 ### Task Breakdown
+1. Ensure the existence of a shopping cart database. This database should contain entries for username, item ID, and quantity.  
+2. Implement a button on the main page that allows the buyer to view contents in their shopping cart.  
+3. Display the content of the buyer's cart upon request.  
+3a. For each entry in the shopping cart database that matches the buyer's username, search for the item ID in the inventory database and display all relevant details regarding the product.  
 
 ## User Story 12:
 ### Remove Item from Cart
+As a buyer, I would like to be able to remove items that I have in my shopping cart
 ### Task Breakdown
+1. Ensure the existence of a shopping cart database. This database should contain entries for username, item ID, and quantity.  
+2. Implement a way for the user to be able to view their shopping cart (User story 11).  
+3. Implement a checkbox next to each item being displayed when the user is viewing their cart.  
+4. Implement a button for remove item from cart at the bottom of the page.
+5. Upon selecting and clicking the button, perform the necessary operations for each item that is selected.  
+5a. If the quantity for the item in the buyer's cart is not 1, decrement the quantity by 1. Else, remove the entry for the item in the shopping cart database.  
+5b. Increment the quantity in stock for the item in the inventory database by 1.
 
 ## User Story 13:
-### Create Account
+### View Order History
+As a user, I would like to be able to view the order histories for purchases that are relevant to my interest
 ### Task Breakdown
+1. Ensure the existence of an order history database. This database should contain: username, item ID, quantity, and date.  
+2. Implement a button on the main page of the website that allows each user to view order history.  
+3. Depending on the user type, display the appropriate order history including details regarding the buyer and seller's username, item's ID and its details obtained from the inventory database, quantity purchased, and date purchased.  
+3a. If the user is an admin, iterate through the order history database and display the 20 most recent transactions. 
+3b. If the user is a seller, iterate through the order history database and display all transactions belonging to the seller's username.  
+3c. If the user is a buyer, iterate through the order history database and display all transactions belonging to the buyer's username.
