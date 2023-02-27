@@ -1,5 +1,5 @@
 ## User Story 1:
-### Approve/Block new products
+### Approve/Block seller's products
 As an admin, I would like to be able to approve and block products from sellers to maintain the integrity of the website
 ### Task Breakdown
 1. Create a database table for a seller to store their inventory.   
