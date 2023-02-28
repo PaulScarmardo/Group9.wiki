@@ -1,5 +1,5 @@
 ## User Story 1:
-### Approve/Block seller's products
+### Approve/Block Seller's Products
 As an admin, I would like to be able to approve and block products from sellers to maintain the integrity of the website
 ### Task Breakdown
 1. Create a database table for a seller to store their inventory.   
@@ -12,7 +12,7 @@ As an admin, I would like to be able to approve and block products from sellers 
 3e. The process will be repeated until the admin chooses to exit the table.  
 
 ## User Story 2:
-### Search for different users
+### Search for Different Users
 As an admin, I would like to be able to search for different users to either block them or give them new permissions
 ### Task Breakdown
 1. To search for users, we will need to create a database table filled with the users' info: Name, Username, Password, Payment Info, and Shipping Address.  
@@ -22,7 +22,7 @@ As an admin, I would like to be able to search for different users to either blo
 2c. If the user is not found, the screen will display a message telling the admin that no user with that username was found.  
 
 ## User Story 3:
-### Add item to cart
+### Add item to Cart
 As a buyer, I would like to have an option to add an item to my shopping cart, which I can use to purchase a number of items at once
 ### Task Breakdown
 1. Create a database that stores data on users' shopping carts. The table should hold: username, item ID, and quantity.  
@@ -36,7 +36,7 @@ As a buyer, I would like to have an option to add an item to my shopping cart, w
 4. Decrement the quantity in stock for the item in the inventory database accordingly.  
 
 ## User Story 4:
-### Search for an item
+### Search for an Item
 As a buyer, I would like to be able to search for a specific item I want
 
 ### Task Breakdown 
