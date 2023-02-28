@@ -10,3 +10,6 @@
 
 ### State Diagram: User Story 4-Seach for an item
 ![Search for an Item State Diagram](https://user-images.githubusercontent.com/110073863/221756810-64714f81-3264-4ab6-9899-6ac7f58bd1cf.png)
+
+### State Diagram: User Story 5-Add item to site
+![image](https://user-images.githubusercontent.com/110073863/221760262-13ac8f0b-05a1-43e0-8da7-a5842d5ac421.png)
