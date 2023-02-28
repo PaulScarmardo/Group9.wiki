@@ -22,6 +22,9 @@
 
 
 
+### State Diagram: User Story 11-View Shopping Cart
+![View Shopping Cart State Diagram](https://user-images.githubusercontent.com/110073863/221943179-8fdc6982-1a9e-4d1d-94b1-83803c9f6df3.png)
+
 ### State Diagram: User Story 12-Remove Item from Cart
 ![Remove Item from Cart State Diagram](https://user-images.githubusercontent.com/110073863/221940339-4fd6fe26-0088-41f2-957c-0d818e71838e.png)
 
