@@ -22,5 +22,8 @@
 
 
 
+### State Diagram: User Story 12-Remove Item from Cart
+![Remove Item from Cart State Diagram](https://user-images.githubusercontent.com/110073863/221939784-ac073f0d-862a-40b9-be4f-0f6b8742d491.png)
+
 ### State Diagram: User Story 13-View Order History
 ![View Order History State Diagram](https://user-images.githubusercontent.com/110073863/221921766-69d060fc-30e0-43de-8236-be6c84976314.png)
