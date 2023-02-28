@@ -22,6 +22,9 @@
 
 
 
+### State Diagram: User Story 10-Checkout
+![Checkout State Diagram](https://user-images.githubusercontent.com/110073863/221962713-c80cecb9-ffd2-40de-9880-56289d42562c.png)
+
 ### State Diagram: User Story 11-View Shopping Cart
 ![View Shopping Cart State Diagram](https://user-images.githubusercontent.com/110073863/221943179-8fdc6982-1a9e-4d1d-94b1-83803c9f6df3.png)
 
