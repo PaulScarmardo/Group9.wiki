@@ -1,21 +1,25 @@
 ## used for state/activity diagrams
-### State Diagram: User Story 1-Approve/Block seller's products
+### State Diagram: User Story 1-Approve/Block Seller's Products
 ![Approve-Block Seller's Products State Diagram](https://user-images.githubusercontent.com/110073863/221768741-e2229fea-0668-427a-a991-155b53bd5dca.png)
 
-### State Diagram: User Story 2-Search for different users
+### State Diagram: User Story 2-Search for Different Users
 ![Search for Different Users State Diagram](https://user-images.githubusercontent.com/110073863/221768701-f9758270-c7b0-45c1-afd3-0523ceaa847d.png)
 
-### State Diagram: User Story 3-Add item to cart
+### State Diagram: User Story 3-Add Item to Cart
 ![Add Item to Cart State Diagram](https://user-images.githubusercontent.com/110073863/221768664-f0b42201-b36d-4439-9e40-49c0e5fa2ad3.png)
 
-### State Diagram: User Story 4-Seach for an item
+### State Diagram: User Story 4-Seach for an Item
 ![Search for an Item State Diagram](https://user-images.githubusercontent.com/110073863/221768642-cdcac1b7-b232-4672-bdd3-03807eca4445.png)
 
-### State Diagram: User Story 5-Add item to site
+### State Diagram: User Story 5-Adding Item to Site
 ![Add Item to Site State Diagram](https://user-images.githubusercontent.com/110073863/221768602-c4226ff3-bc87-4259-a673-2ba7c570208f.png)
 
-### State Diagram: User Story 6-Changing item on site
+### State Diagram: User Story 6-Changing Item on Site
 ![Changing Item on Site State Diagram](https://user-images.githubusercontent.com/110073863/221768557-f5f95778-13fa-4e32-9591-7c9282d9c757.png)
 
 ### State Diagram: User Story 8-Login/Logout
 ![Login-Logout State Diagram](https://user-images.githubusercontent.com/110073863/221766235-90ab453d-b9a6-4874-8ac8-09fa68286d23.png)
+
+
+
+### State Diagram: User Story 13-View Order History
