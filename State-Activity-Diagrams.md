@@ -7,3 +7,6 @@
 
 ### State Diagram: User Story 3-Add item to cart
 ![Add Item to Cart State Diagram](https://user-images.githubusercontent.com/110073863/221755100-2c83adf5-9283-474c-b841-51511114e03e.png)
+
+### State Diagram: User Story 4-Seach for an item
+![Search for an Item State Diagram](https://user-images.githubusercontent.com/110073863/221756810-64714f81-3264-4ab6-9899-6ac7f58bd1cf.png)
