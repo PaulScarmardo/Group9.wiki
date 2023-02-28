@@ -1,18 +1,21 @@
 ## used for state/activity diagrams
 ### State Diagram: User Story 1-Approve/Block seller's products
-![Approve-Block Seller's Products State Diagram](https://user-images.githubusercontent.com/110073863/221755017-5a8bfbe6-cd32-4537-a6fe-b78f246ef87f.png)
+![Approve-Block Seller's Products State Diagram](https://user-images.githubusercontent.com/110073863/221768741-e2229fea-0668-427a-a991-155b53bd5dca.png)
 
 ### State Diagram: User Story 2-Search for different users
-![Search for Different Users State Diagram](https://user-images.githubusercontent.com/110073863/221707642-aa3cf05f-b62b-4ce2-b564-65a67b0e28cf.png)
+![Search for Different Users State Diagram](https://user-images.githubusercontent.com/110073863/221768701-f9758270-c7b0-45c1-afd3-0523ceaa847d.png)
 
 ### State Diagram: User Story 3-Add item to cart
-![Add Item to Cart State Diagram](https://user-images.githubusercontent.com/110073863/221755100-2c83adf5-9283-474c-b841-51511114e03e.png)
+![Add Item to Cart State Diagram](https://user-images.githubusercontent.com/110073863/221768664-f0b42201-b36d-4439-9e40-49c0e5fa2ad3.png)
 
 ### State Diagram: User Story 4-Seach for an item
-![Search for an Item State Diagram](https://user-images.githubusercontent.com/110073863/221756810-64714f81-3264-4ab6-9899-6ac7f58bd1cf.png)
+![Search for an Item State Diagram](https://user-images.githubusercontent.com/110073863/221768642-cdcac1b7-b232-4672-bdd3-03807eca4445.png)
 
 ### State Diagram: User Story 5-Add item to site
-![Add Item to Site State Diagram](https://user-images.githubusercontent.com/110073863/221763004-2fe63630-d287-4f8b-83d7-90a19419cda3.png)
+![Add Item to Site State Diagram](https://user-images.githubusercontent.com/110073863/221768602-c4226ff3-bc87-4259-a673-2ba7c570208f.png)
 
 ### State Diagram: User Story 6-Changing item on site
-![Changing Item on Site State Diagram](https://user-images.githubusercontent.com/110073863/221763071-dce46980-d171-42ec-a7a2-58c661ff2df8.png)
+![Changing Item on Site State Diagram](https://user-images.githubusercontent.com/110073863/221768557-f5f95778-13fa-4e32-9591-7c9282d9c757.png)
+
+### State Diagram: User Story 8-Login/Logout
+![Login-Logout State Diagram](https://user-images.githubusercontent.com/110073863/221766235-90ab453d-b9a6-4874-8ac8-09fa68286d23.png)
