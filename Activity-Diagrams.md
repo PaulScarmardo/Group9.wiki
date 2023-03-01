@@ -12,3 +12,22 @@
 ### Activity Diagram: User Story 4-Search for item
 ![image](https://user-images.githubusercontent.com/123522556/222019124-f9a9873b-5876-4828-85fa-24d0f1c98b64.png)
 
+### Activity Diagram: User Story 5-Add item to site
+
+### Activity Diagram: User Story 6-Changing item on site
+
+### Activity Diagram: User Story 7-Accept Payment
+
+### Activity Diagram: User Story 8-Login/Logout
+
+### Activity Diagram: User Story 9-Return product
+
+### Activity Diagram: User Story 10-Checkout
+
+### Activity Diagram: User Story 11-View shopping cart
+
+### Activity Diagram: User Story 12-Remove item from cart
+
+### Activity Diagram: User Story 13-View order history
+
+
