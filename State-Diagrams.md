@@ -4,12 +4,10 @@
 ### Activity Diagram: User Story 1-Approve/Block Seller's Products
 ![image](https://user-images.githubusercontent.com/123522556/222014853-0ade352e-0aee-4b2d-b22e-63afa681d110.png)
 
-
 ### State Diagram: User Story 2-Search for Different Users
 ![Search for Different Users State Diagram](https://user-images.githubusercontent.com/110073863/221768701-f9758270-c7b0-45c1-afd3-0523ceaa847d.png)
 ### Activity Diagram: User Story 2-Search for Different Users
 ![image](https://user-images.githubusercontent.com/123522556/222015859-8943956d-cb86-4960-a9e6-d12f9c5bbf5e.png)
-
 
 ### State Diagram: User Story 3-Add Item to Cart
 ![Add Item to Cart State Diagram](https://user-images.githubusercontent.com/110073863/221768664-f0b42201-b36d-4439-9e40-49c0e5fa2ad3.png)
@@ -25,8 +23,6 @@
 
 ### State Diagram: User Story 8-Login/Logout
 ![Login-Logout State Diagram](https://user-images.githubusercontent.com/110073863/221766235-90ab453d-b9a6-4874-8ac8-09fa68286d23.png)
-
-
 
 ### State Diagram: User Story 10-Checkout
 ![Checkout State Diagram](https://user-images.githubusercontent.com/110073863/221962713-c80cecb9-ffd2-40de-9880-56289d42562c.png)
