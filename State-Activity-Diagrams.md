@@ -1,6 +1,9 @@
 ## used for state/activity diagrams
 ### State Diagram: User Story 1-Approve/Block Seller's Products
 ![Approve-Block Seller's Products State Diagram](https://user-images.githubusercontent.com/110073863/221768741-e2229fea-0668-427a-a991-155b53bd5dca.png)
+### Activity Diagram: User Story 1-Approve/Block Seller's Products
+![image](https://user-images.githubusercontent.com/123522556/222014853-0ade352e-0aee-4b2d-b22e-63afa681d110.png)
+
 
 ### State Diagram: User Story 2-Search for Different Users
 ![Search for Different Users State Diagram](https://user-images.githubusercontent.com/110073863/221768701-f9758270-c7b0-45c1-afd3-0523ceaa847d.png)
