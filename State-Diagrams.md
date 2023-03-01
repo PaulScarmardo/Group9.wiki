@@ -4,8 +4,6 @@
 
 ### State Diagram: User Story 2-Search for Different Users
 ![Search for Different Users State Diagram](https://user-images.githubusercontent.com/110073863/221768701-f9758270-c7b0-45c1-afd3-0523ceaa847d.png)
-### Activity Diagram: User Story 2-Search for Different Users
-![image](https://user-images.githubusercontent.com/123522556/222015859-8943956d-cb86-4960-a9e6-d12f9c5bbf5e.png)
 
 ### State Diagram: User Story 3-Add Item to Cart
 ![Add Item to Cart State Diagram](https://user-images.githubusercontent.com/110073863/221768664-f0b42201-b36d-4439-9e40-49c0e5fa2ad3.png)
