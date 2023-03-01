@@ -54,7 +54,7 @@ As a seller, I would like to be able to add an item to the site as a seller with
      1a. The database should include the item name, price, category, and description  
 2. Sellers will create an item for the site  
      2a. The item will include the name, price, category, and description  
-3. From there the item will be added to the site  
+3. From there the item will be added to the database and the site  
 
 ## User Story 6:
 ### Changing Item on Site
