@@ -8,3 +8,7 @@
 
 ### Activity Diagram: User Story 3-Add item to cart
 ![image](https://user-images.githubusercontent.com/123522556/222018403-e73656b4-fb1c-49d2-8bb5-c6fa95e2ec52.png)
+
+### Activity Diagram: User Story 4-Search for item
+![image](https://user-images.githubusercontent.com/123522556/222019124-f9a9873b-5876-4828-85fa-24d0f1c98b64.png)
+
