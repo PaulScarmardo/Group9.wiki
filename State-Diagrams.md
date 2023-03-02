@@ -20,6 +20,9 @@
 ### State Diagram: User Story 8-Login/Logout
 ![Login-Logout State Diagram](https://user-images.githubusercontent.com/110073863/221766235-90ab453d-b9a6-4874-8ac8-09fa68286d23.png)
 
+### State Diagram: User Story 9-Return an Item
+![Return an Item State Diagram](https://user-images.githubusercontent.com/110073863/222585757-992b6035-ccf8-4f11-ada6-cea5d3c65841.png)
+
 ### State Diagram: User Story 10-Checkout
 ![Checkout State Diagram](https://user-images.githubusercontent.com/110073863/221962713-c80cecb9-ffd2-40de-9880-56289d42562c.png)
 
