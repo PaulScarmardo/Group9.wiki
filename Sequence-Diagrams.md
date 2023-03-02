@@ -11,13 +11,13 @@
 ## User Story 6 (Changing Item on Site):
 ![change item](https://user-images.githubusercontent.com/102385954/221343177-32f70696-25db-44ab-9bee-ca1aec1eab2c.PNG)
 ## User Story 7 (Accept Payment):
-
+![accept payment](https://user-images.githubusercontent.com/102385954/222509688-526178dd-240c-482b-9be1-7b3af028cbd9.PNG)
 ## User Story 8 (Login):
 ![login](https://user-images.githubusercontent.com/102385954/221343187-d9219716-5311-47c5-b489-d6e75a09b747.PNG)
 ## User Story 9 (Return Product):
-![return product](https://user-images.githubusercontent.com/102385954/221343193-b61c05d2-5254-460d-8f26-c22e7d30aadf.PNG)
+![return product](https://user-images.githubusercontent.com/102385954/222509737-97f0d363-9c6a-432e-9668-bec3a9da7e45.PNG)
 ## User Story 10 (Checkout):
-![checkout](https://user-images.githubusercontent.com/102385954/221343123-8d7cd6a6-ba85-41dd-a9fe-fdec92af62e7.PNG)
+![checkout](https://user-images.githubusercontent.com/102385954/222509788-52f3c9f6-016b-4e73-ba7f-f76b435e4f2c.PNG)
 ## User Story 11 (View Shopping Cart):
 ![view cart](https://user-images.githubusercontent.com/102385954/221343127-d59b20b3-8dd3-47b9-81d5-5b87443bc1cf.PNG)
 ## User Story 12 (Remove Item from Cart):
