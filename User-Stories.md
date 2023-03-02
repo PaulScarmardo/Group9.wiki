@@ -69,7 +69,7 @@ As a seller, I would like to be able to modify an item I have already put on the
 ### Accept Payment
 As a seller, I should be able to accept payment from buyers
 ### Task Breakdown
-1. Make sure the corresponding buyer and seller has their accounts linked to a payment API.  
+1. Make sure the corresponding buyer and seller have their credit card accounts linked to a payment API.  
 1a. The accounts will be premade accounts that does not contain real currency.  
 2. Upon the buyer purchasing an item, the API should perform the necessary actions to the users' accounts.  
 2a. Deduct the product's amount from the buyer's account.  
@@ -103,7 +103,7 @@ As a buyer, I would like to be able to return a product that I have purchased pr
 6. Modify databases accordingly.  
 6a. Decrement the purchased quantity in order history database accordingly.  
 6b. Increment the stock quantity in inventory database accordingly.  
-7. Return the appropriate amount of credit back to the buyer in the payment API.
+7. Deduct the appropriate amount of money from the seller's account with the payment API and return that amount back to the buyer.
 
 ## User Story 10:
 ### Checkout
@@ -113,7 +113,7 @@ As a buyer, I would like to be able to purchase everything that I have in my sho
 2. Implement a way for the buyer to view their cart (user story 11).  
 3. Implement a checkout button on the view shopping cart page.  
 4. Perform the necessary operations when the user chooses to checkout.  
-4a. For each item that the buyer has bought, update the balance entry for the respective sellers in the user database.  
+4a. For each item that the buyer has bought, deduct the product's amount from the buyer's payment account and deposit into the seller's account through the payment API.  
 4b. Clear all entries in the cart database belonging to the current buyer's username.  
 5. Display a thank you message on the screen at the end of the process.  
 
