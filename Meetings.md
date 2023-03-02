@@ -29,3 +29,8 @@
 **2/24/2023**
 * Finished assigning the remainder diagrams to team members
 * Started on activity and state diagrams
+
+**2/28/2023**
+* Continued to work on activity and state diagrams
+* Finished the last bit of task breakdowns
+* Started on architecture diagram
