@@ -70,6 +70,7 @@ As a seller, I would like to be able to modify an item I have already put on the
 As a seller, I should be able to accept payment from buyers
 ### Task Breakdown
 1. Make sure the corresponding buyer and seller has their accounts linked to a payment API.  
+1a. The accounts will be premade accounts that does not contain real currency.  
 2. Upon the buyer purchasing an item, the API should perform the necessary actions to the users' accounts.  
 2a. Deduct the product's amount from the buyer's account.  
 2b. Deposit the product's amount into the seller's account.  
