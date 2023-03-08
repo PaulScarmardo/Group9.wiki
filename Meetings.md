@@ -34,3 +34,6 @@
 * Continued to work on activity and state diagrams
 * Finished the last bit of task breakdowns
 * Started on architecture diagram
+
+**3/7/2023**
+* Agreed on meeting time with professor
