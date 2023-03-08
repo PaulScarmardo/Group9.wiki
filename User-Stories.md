@@ -62,8 +62,10 @@ As a seller, I would like to be able to modify an item I have already put on the
 ### Task Breakdown
 1. Create an inventory database for the separate items on the site.  
      1a. The database should include the item name, price, category, and description.  
-2. Use a python search algorithm to search through the database for the item.  
-     2a. Be able to access the database and be able to change everything about the item.  
+2. We will use HTML to display a search bar  
+   2a. Use a python search algorithm to search through the database for the item.  
+   2b. If the item is found be display the item and be able to edit it  
+   2c. If the item isn't found display an error message    
 
 ## User Story 7:
 ### Accept Payment
