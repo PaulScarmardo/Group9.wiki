@@ -17,6 +17,9 @@
 ### State Diagram: User Story 6-Changing Item on Site
 ![Changing Item on Site State Diagram](https://user-images.githubusercontent.com/110073863/221768557-f5f95778-13fa-4e32-9591-7c9282d9c757.png)
 
+### State Diagram: User Story 7-Accept Payment
+![Accept Payment State Diagram](https://user-images.githubusercontent.com/110073863/223599583-72c35411-f072-442a-ad2e-a0b579fe064a.png)
+
 ### State Diagram: User Story 8-Login/Logout
 ![Login-Logout State Diagram](https://user-images.githubusercontent.com/110073863/221766235-90ab453d-b9a6-4874-8ac8-09fa68286d23.png)
 
