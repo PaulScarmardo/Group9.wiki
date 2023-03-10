@@ -33,11 +33,19 @@
 
 
 ### Activity Diagram: User Story 10-Checkout
+![image](https://user-images.githubusercontent.com/123522556/224217436-1c028539-1f73-43e8-932e-2b5bcc4e59ec.png)
+
 
 ### Activity Diagram: User Story 11-View shopping cart
+![image](https://user-images.githubusercontent.com/123522556/224217718-0293c000-5756-41da-bf47-668f7e83b9f1.png)
+
 
 ### Activity Diagram: User Story 12-Remove item from cart
+![image](https://user-images.githubusercontent.com/123522556/224218573-d1227b07-a7a3-4041-8f92-0a6d3d16d210.png)
+
 
 ### Activity Diagram: User Story 13-View order history
+![image](https://user-images.githubusercontent.com/123522556/224219426-9753663f-eccd-4849-951a-90c32000c9c8.png)
+
 
 
