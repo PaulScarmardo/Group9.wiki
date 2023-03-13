@@ -3,4 +3,5 @@
 
 # Component Diagrams
 ### User Interface for Buyer
-![UI for buyer](https://user-images.githubusercontent.com/102385954/222879213-93b740ea-e352-4ed4-bb36-d1f8cd0c47b8.PNG)
+![interface for buyer](https://user-images.githubusercontent.com/102385954/224816998-9a456bf0-307d-45d9-ac46-92178837b5a5.PNG)
+
