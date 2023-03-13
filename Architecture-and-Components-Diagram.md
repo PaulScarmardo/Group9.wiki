@@ -9,6 +9,7 @@
 ![seller interface](https://user-images.githubusercontent.com/102385954/224819360-4b056a62-2c43-43e5-b415-ec8ae9bdcda3.PNG)
 
 ### Presentation Layer (User Interface for Admin)
+![admin interface](https://user-images.githubusercontent.com/102385954/224821845-5ad195b1-dd66-4b42-ac3d-43895b717b9a.PNG)
 
 ### Application Layer
 
