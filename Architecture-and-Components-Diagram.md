@@ -12,6 +12,6 @@
 ![admin interface](https://user-images.githubusercontent.com/102385954/224821845-5ad195b1-dd66-4b42-ac3d-43895b717b9a.PNG)
 
 ### Application Layer
-![middle layer](https://user-images.githubusercontent.com/102385954/224827100-51e8c456-f152-4a13-bd73-1c445c3c16a6.PNG)
+![middle layer](https://user-images.githubusercontent.com/102385954/224827927-cfc49511-0046-45a5-87e5-cccf1d5ca480.PNG)
 
 ### Data Layer
