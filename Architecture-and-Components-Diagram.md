@@ -10,7 +10,9 @@
 
 ### Presentation Layer (User Interface for Admin)
 ![admin interface](https://user-images.githubusercontent.com/102385954/224821845-5ad195b1-dd66-4b42-ac3d-43895b717b9a.PNG)
+![middle layer](https://user-images.githubusercontent.com/102385954/224827100-51e8c456-f152-4a13-bd73-1c445c3c16a6.PNG)
 
 ### Application Layer
+
 
 ### Data Layer
