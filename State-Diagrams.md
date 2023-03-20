@@ -1,4 +1,4 @@
-## used for state/activity diagrams
+## used for state diagrams
 ### State Diagram: User Story 1-Approve/Block Seller's Products
 ![Approve-Block Seller's Products State Diagram](https://user-images.githubusercontent.com/110073863/221768741-e2229fea-0668-427a-a991-155b53bd5dca.png)
 
