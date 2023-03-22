@@ -37,3 +37,7 @@
 
 **3/7/2023**
 * Agreed on meeting time with professor
+
+**3/21/2023**
+* Set up a shared google doc for test plan document
+* looked into implementing Circle CI on GitHub
