@@ -40,4 +40,4 @@
 
 **3/21/2023**
 * Set up a shared google doc for test plan document
-* looked into implementing Circle CI on GitHub
+* looked into implementing Circle CI onto GitHub
