@@ -21,8 +21,8 @@ Produced Output: response status code = 200 & response contains the message 'Inv
 Test Result: **pass**
 ### test_logout
 Input: A POST request to the 'logout' view  
-Expected Output: session is cleared & response redirect = 'login'
-Produced Output: session is cleared & response redirect = 'login'
+Expected Output: session is cleared & response redirect = 'login'  
+Produced Output: session is cleared & response redirect = 'login'  
 Test Result: **pass**
 
 ## Test Cases for Buyer:
