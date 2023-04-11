@@ -40,4 +40,14 @@
 
 **3/21/2023**
 * Set up a shared google doc for test plan document
-* looked into implementing Circle CI onto GitHub
+* looked into implementing CircleCI onto GitHub
+
+**3/28/2023**
+* Continued to work on configuring CircleCI
+
+**4/4/2023**
+* Uploaded the first version of the website
+* Successfully ran the website
+
+**4/11/2023**
+* Finished up documentation
