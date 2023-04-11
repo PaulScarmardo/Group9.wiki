@@ -10,6 +10,8 @@ As an admin, I would like to be able to approve and block products from sellers 
 3c. The product that has been blocked will be removed from the seller's inventory table.  
 3d. The admin will then be redirected back to the seller's inventory table with it refreshed and no longer containing the product that was just blocked.  
 3e. The process will be repeated until the admin chooses to exit the table.  
+### Acceptance Testing
+Status: Incomplete
 
 ## User Story 2:
 ### Search for Different Users
@@ -20,6 +22,8 @@ As an admin, I would like to be able to search for different users to either blo
 2a. The search bar will look for a user based on the Username of the user being searched since usernames are more unique than a user's name. We will use a Python search algorithm to find the user in the table.  
 2b. If the user is found, all of the info associated with it will be displayed for the admin to see.  
 2c. If the user is not found, the screen will display a message telling the admin that no user with that username was found.  
+### Acceptance Testing
+Status: Incomplete
 
 ## User Story 3:
 ### Add item to Cart
@@ -34,6 +38,13 @@ As a buyer, I would like to have an option to add an item to my shopping cart, w
 3b. If the corresponding item is found under the username, simply increment its quantity by 1.  
 3c. If the item is not found, insert a new entry in alphabetical/increasing order based on usernames then item ID.  
 4. Decrement the quantity in stock for the item in the inventory database accordingly.  
+### Acceptance Testing
+1. Log in as a buyer  
+2. Find an item to add to cart  
+3. Click the 'Add To Cart' button under the item  
+4. Click the '+' next to '# in Cart' to increase the quantity of the item in cart  
+  
+status: **Finished**
 
 ## User Story 4:
 ### Search for an Item
@@ -45,6 +56,13 @@ As a buyer, I would like to be able to search for a specific item I want
 2a. The search bar will look for an item based on the name of the item and will use a python search algorithm like linear or binary search to find the item in the table.  
 2b. If the item is found, all of the properties should be pulled and displayed from the database for the user to view.  
 2c. If the item is not found, instead of displaying items, the screen will be empty and display a message telling the user no items with that name were found. 
+### Acceptance Testing
+1. Log in as a buyer  
+2. Click the search bar on top of the store page  
+3. Type in the name of the desired item  
+4. Click 'Search' next to the search bar  
+  
+Status: **Finished**
 
 ## User Story 5: 
 ### Adding Item to Site
@@ -55,6 +73,13 @@ As a seller, I would like to be able to add an item to the site as a seller with
 2. Sellers will create an item for the site  
      2a. The item will include the name, price, category, and description  
 3. From there the item will be added to the database and the site  
+### Acceptance Testing
+1. Log in as a seller  
+2. Click 'Add New Item' on the menu page  
+3. Fill in all the required sections regarding the new product  
+4. Click 'Register Product' when done  
+  
+Status: **Finished**
 
 ## User Story 6:
 ### Changing Item on Site
@@ -66,6 +91,9 @@ As a seller, I would like to be able to modify an item I have already put on the
    2a. Use a python search algorithm to search through the database for the item.  
    2b. If the item is found be display the item and be able to edit it  
    2c. If the item isn't found display an error message    
+### Acceptance Testing
+  
+Status: **Finished**
 
 ## User Story 7:
 ### Accept Payment
