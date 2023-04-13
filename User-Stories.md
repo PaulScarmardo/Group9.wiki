@@ -186,7 +186,7 @@ As a buyer, I would like to be able to purchase everything that I have in my sho
 5. Display a thank you message on the screen at the end of the process.  
 ### Acceptance Testing
 1. Log in as a buyer  
-2. Click 'cart' on the NavBar  
+2. Click 'Cart' on the NavBar  
 3. Click 'Check out'  
 4. Fill in address and phone number on the Check Out Form  
 5. Click 'Check out' again on the Check Out Form  
@@ -203,7 +203,7 @@ As a buyer, I would like to be able to view everything that I have in my shoppin
 3a. For each entry in the shopping cart database that matches the buyer's username, search for the item ID in the inventory database and display all relevant details regarding the product.  
 ### Acceptance Testing
 1. Log in as a buyer  
-2. Click 'cart' on the NavBar  
+2. Click 'Cart' on the NavBar  
   
 Status: **Finished**
 
