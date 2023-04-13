@@ -105,9 +105,9 @@ As a seller, I would like to be able to modify an item I have already put on the
 ### Acceptance Testing
 1. Log in as a seller  
 2. Find the item that needs to be changed under 'Your Products'  
-3. Click 'Edit'  
+3. Click 'Edit' next to the item  
 4. Modify any field that needs to be modified  
-5. Click 'Save'  
+5. Click 'Save' when done  
   
 Status: **Finished**
 
