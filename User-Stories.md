@@ -237,7 +237,7 @@ As a user, I would like to be able to view the order histories for purchases tha
 3c. If the user is a buyer, iterate through the order history database and display all transactions belonging to the buyer's username.
 ### Acceptance Testing
 1. Log in as any type of user  
-2.  
+2. Depending on the user type:  
 2a. For buyers, Click 'Orders' on the NavBar  
 2b. For sellers, Click 'History' on the NavBar  
 2c. For admins, Click 'Orders' on the NavBar  
