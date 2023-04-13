@@ -11,7 +11,13 @@ As an admin, I would like to be able to approve and block products from sellers 
 3d. The admin will then be redirected back to the seller's inventory table with it refreshed and no longer containing the product that was just blocked.  
 3e. The process will be repeated until the admin chooses to exit the table.  
 ### Acceptance Testing
-Status: Incomplete
+1. Log in as an admin  
+2. Click 'view all products' on the NavBar  
+3. Click on a product to inspect  
+4. Click 'Block Item' to remove the item from site  
+5. Proceed to the other items if the item passes inspection  
+  
+Status: Incomplete (Admin functionality implemented next sprint)
 
 ## User Story 2:
 ### Search for Different Users
@@ -23,7 +29,12 @@ As an admin, I would like to be able to search for different users to either blo
 2b. If the user is found, all of the info associated with it will be displayed for the admin to see.  
 2c. If the user is not found, the screen will display a message telling the admin that no user with that username was found.  
 ### Acceptance Testing
-Status: Incomplete
+1. Log in as an admin  
+2. Click the search bar on top of the home page  
+3. Type in the email address or the name of a user  
+4. Click on any of the users found to view their profile  
+  
+Status: Incomplete (Admin functionality implemented next sprint)
 
 ## User Story 3:
 ### Add item to Cart
@@ -92,6 +103,11 @@ As a seller, I would like to be able to modify an item I have already put on the
    2b. If the item is found be display the item and be able to edit it  
    2c. If the item isn't found display an error message    
 ### Acceptance Testing
+1. Log in as a seller  
+2. Find the item that needs to be changed under 'Your Products'  
+3. Click 'Edit'  
+4. Modify any field that needs to be modified  
+5. Click 'Save'  
   
 Status: **Finished**
 
@@ -104,6 +120,13 @@ As a seller, I should be able to accept payment from buyers
 2. Upon the buyer purchasing an item, the API should perform the necessary actions to the users' accounts.  
 2a. Deduct the product's amount from the buyer's account.  
 2b. Deposit the product's amount into the seller's account.  
+### Acceptance Testing
+1. Log in as a seller  
+2. List an item to be sold  
+3. Wait for a buyer to purchase the item  
+4. Check 'Balance' on the home page to see the change in balance  
+  
+Status: **Finished**
 
 ## User Story 8:
 ### Login/Logout
@@ -116,7 +139,15 @@ As a user, I would like to be able to login to my account using a username and p
 2b. Upon entering, the program will use a search algorithm like linear or binary search to efficiently search the database for a matching username and password.  
 2c. If it cannot find the matching pair, it will error out notifying the username or password was wrong.  
 2d. It will then repeat this process until the condition is met. 
-3. If condition is met, direct user to login page 
+3. If condition is met, direct user to login page  
+### Acceptance Testing
+1. Under the Login page type in the email  
+2. Under the Login page type in the password  
+3. Click 'Login'  
+4. Complete any necessary tasks while logged in  
+5. Click 'Logout' on the NavBar  
+  
+Status: **Finished**
 
 ## User Story 9:
 ### Return Product
@@ -134,6 +165,13 @@ As a buyer, I would like to be able to return a product that I have purchased pr
 6a. Decrement the purchased quantity in order history database accordingly.  
 6b. Increment the stock quantity in inventory database accordingly.  
 7. Deduct the appropriate amount of money from the seller's account with the payment API and return that amount back to the buyer.
+### Acceptance Testing
+1. Log in as a buyer  
+2. Click 'Orders' on the NavBar  
+3. Find the product to be returned under 'Your Orders'  
+4. Click 'Return Product' next to the product  
+  
+Status: **Finished**
 
 ## User Story 10:
 ### Checkout
@@ -146,6 +184,14 @@ As a buyer, I would like to be able to purchase everything that I have in my sho
 4a. For each item that the buyer has bought, deduct the product's amount from the buyer's payment account and deposit into the seller's account through the payment API.  
 4b. Clear all entries in the cart database belonging to the current buyer's username.  
 5. Display a thank you message on the screen at the end of the process.  
+### Acceptance Testing
+1. Log in as a buyer  
+2. Click 'cart' on the NavBar  
+3. Click 'Check out'  
+4. Fill in address and phone number on the Check Out Form  
+5. Click 'Check out' again on the Check Out Form  
+  
+Status: **Finished**
 
 ## User Story 11:
 ### View Shopping Cart
@@ -155,6 +201,11 @@ As a buyer, I would like to be able to view everything that I have in my shoppin
 2. Implement a button on the main page that allows the buyer to view contents in their shopping cart.  
 3. Display the content of the buyer's cart upon request.  
 3a. For each entry in the shopping cart database that matches the buyer's username, search for the item ID in the inventory database and display all relevant details regarding the product.  
+### Acceptance Testing
+1. Log in as a buyer  
+2. Click 'cart' on the NavBar  
+  
+Status: **Finished**
 
 ## User Story 12:
 ### Remove Item from Cart
@@ -167,6 +218,12 @@ As a buyer, I would like to be able to remove items that I have in my shopping c
 5. Upon selecting and clicking the button, perform the necessary operations for each item that is selected.  
 5a. If the quantity for the item in the buyer's cart is not 1, decrement the quantity by 1. Else, remove the entry for the item in the shopping cart database.  
 5b. Increment the quantity in stock for the item in the inventory database by 1.
+### Acceptance Testing
+1. Log in as a buyer  
+2. Find the item to be removed from cart through either searching or navigating the store page  
+3. Click the '-' icon under the item until the desired quantity of that item in cart is reached  
+  
+Status: **Finished**
 
 ## User Story 13:
 ### View Order History
@@ -178,3 +235,10 @@ As a user, I would like to be able to view the order histories for purchases tha
 3a. If the user is an admin, iterate through the order history database and display the 20 most recent transactions.  
 3b. If the user is a seller, iterate through the order history database and display all transactions belonging to the seller's username.  
 3c. If the user is a buyer, iterate through the order history database and display all transactions belonging to the buyer's username.
+### Acceptance Testing
+1. Log in as any type of user  
+2a. For buyers, Click 'Orders' on the NavBar  
+2b. For sellers, Click 'History' on the NavBar  
+2c. For admins, Click 'Orders' on the NavBar  
+
+Status: **Finished**
