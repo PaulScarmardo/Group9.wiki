@@ -11,17 +11,17 @@ As an admin, I would like to be able to approve and block products from sellers 
 3d. The admin will then be redirected back to the seller's inventory table with it refreshed and no longer containing the product that was just blocked.  
 3e. The process will be repeated until the admin chooses to exit the table.  
 ### Acceptance Testing
-1. Log in as an admin  
-2. Click 'view all products' on the NavBar  
-3. Click on a product to inspect  
-4. Click 'Block Item' to remove the item from site  
-5. Proceed to the other items if the item passes inspection  
+1. Click 'Admin' on the login menu NavBar  
+2. Log in as an admin  
+3. Click 'Products' under 'STORE'  
+4. Select a product to inspect  
+5. Click 'Delete' to remove the product from store inventory  
   
-Status: Incomplete (Admin functionality implemented next sprint)
+Status: **Finished**
 
 ## User Story 2:
 ### Search for Different Users
-As an admin, I would like to be able to search for different users to either block them or give them new permissions
+As an admin, I would like to be able to find different users to either block them or view their information  
 ### Task Breakdown
 1. To search for users, we will need to create a database table filled with the users' info: Name, Username, Password, Payment Info, and Shipping Address.  
 2. We will use HTML to create a visible search bar for the admin to use.  
@@ -29,12 +29,13 @@ As an admin, I would like to be able to search for different users to either blo
 2b. If the user is found, all of the info associated with it will be displayed for the admin to see.  
 2c. If the user is not found, the screen will display a message telling the admin that no user with that username was found.  
 ### Acceptance Testing
-1. Log in as an admin  
-2. Click the search bar on top of the home page  
-3. Type in the email address or the name of a user  
-4. Click on any of the users found to view their profile  
+1. Click 'Admin' on the login menu NavBar  
+2. Log in as an admin  
+3. Click 'Customers' under 'STORE'  
+4. Select a customer to inspect  
+5. Change the 'status' entry to 0 to suspend the user or 1 to unsuspend the user  
   
-Status: Incomplete (Admin functionality implemented next sprint)
+Status: **Finished**
 
 ## User Story 3:
 ### Add item to Cart
