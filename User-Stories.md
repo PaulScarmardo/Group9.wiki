@@ -32,7 +32,7 @@ As an admin, I would like to be able to find different users to either block the
 1. Click 'Admin' on the login menu NavBar  
 2. Log in as an admin  
 3. Click 'Customers' under 'STORE'  
-4. Select a customer to inspect  
+4. Select a user to inspect  
 5. Change the 'status' entry to 0 to suspend the user or 1 to unsuspend the user  
   
 Status: **Finished**
